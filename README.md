@@ -60,4 +60,4 @@ mermaid.js and in `mmdr` (the Rust renderer, mermaid-rs-renderer).
 
 ## Related Issue
 
-<!-- filled in after filing -->
+https://github.com/AlexanderGrooff/mermaid-ascii/issues/69
